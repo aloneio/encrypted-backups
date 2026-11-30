@@ -1,0 +1,11 @@
+{
+  "host_id": "gcp0",
+  "timestamp_utc": "2026-11-30T16-06-46Z-943496415",
+  "encrypted_archive": "backups/gcp0/2026-11-30T16-06-46Z-943496415.tar.zst.age",
+  "encrypted_archive_sha256": "749e2bbbe23fcdb0a9149c45fbfcb9c3b00348c9ae0b0e1ee611234c5357f5b1",
+  "included_paths": [
+    "/home/xwzy/CLIProxyAPI/docker-compose.yml",
+    "/home/xwzy/CLIProxyAPI/.env",
+    "/home/xwzy/nginx-proxy-manager/docker-compose.yml"
+  ]
+}
